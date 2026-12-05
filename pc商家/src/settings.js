@@ -1,0 +1,1 @@
+module.exports={"projectTitle":"Walmart","baseUrl":"https://wlshop.vip/wap/","showSettings":true,"hideContact":true,"countryCode":"44","tagsView":true,"fixedHeader":false,"sidebarLogo":false,"errorLog":"production","siteTitle":"Walmart","hideCertificationPhoto":false,"hideSellerLevel":false,"hideUpdateLoginPassword":false,"hideUpdatePayPassword":false,"hideLoginProtocol":true}

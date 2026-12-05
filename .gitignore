@@ -1,0 +1,25 @@
+# AWS 密钥
+code/data/src/main/resources/credentials
+
+# 压缩文件
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# 数据库备份
+*.sql
+*.sql.gz
+
+# Node
+node_modules/
+
+# 日志
+logs/
+*.log
+
+# 环境变量
+.env
+.env.*
+!.env.example
